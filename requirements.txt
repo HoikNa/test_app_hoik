@@ -1,0 +1,15 @@
+# Core Kivy dependencies
+kivy==2.1.0
+kivymd
+
+# API and networking
+requests
+urllib3
+
+# Android specific
+pyjnius
+
+# Desktop fallback TTS/STT (for development)
+pyttsx3
+SpeechRecognition
+pyaudio
